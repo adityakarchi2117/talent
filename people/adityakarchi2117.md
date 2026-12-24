@@ -1,14 +1,15 @@
-| github | adityakarchi2117 |
-| --- | --- |
-| name | Aditya Pramod Karchi |
-| headline | AI/ML engineering intern building RAG and FastAPI backends in Python |
-| availability | available-now |
-| open_to | full-time, part-time, contract, collaboration |
-| work_mode | hybrid |
-| location | Bengaluru, India |
-| timezone | UTC+5:30 |
-| areas | Python, RAG, LangChain, LangGraph, FastAPI, PostgreSQL, FAISS, SQL |
-| links | https://github.com/adityakarchi2117, https://linkedin.com/in/adityakarchi |
+---
+github: adityakarchi2117
+name: Aditya Pramod Karchi
+headline: AI/ML engineering intern building RAG and FastAPI backends in Python
+availability: available-now
+open_to: full-time, part-time, contract, collaboration
+work_mode: hybrid
+location: Bengaluru, India
+timezone: UTC+5:30
+areas: Python, RAG, LangChain, LangGraph, FastAPI, PostgreSQL, FAISS, SQL
+links: https://github.com/adityakarchi2117, https://linkedin.com/in/adityakarchi
+---
 
 ## What I can do for you
 
